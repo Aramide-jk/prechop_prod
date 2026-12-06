@@ -29,7 +29,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "PreChop — Your meals, planned",
   description: "Plan your meals for delivery across ABU and Sabon Gari, Zaria.",
-  icons: { icon: "/images/favicon.jpeg", shortcut: "/images/favicon.jpeg", apple: "/images/favicon.jpeg" },
+  icons: { icon: "/images/prechop-logo.jpeg", shortcut: "/images/prechop-logo.jpeg", apple: "/images/prechop-logo.jpeg" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
